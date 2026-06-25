@@ -98,7 +98,7 @@ MCPs, and skills. These skills compound that work:
 
 ## Install
 
-Copy the skill folders into a local OpenAI Codex/Agent Skills directory:
+Copy the skill folders into a local Agent Skills directory:
 
 ```bash
 cp -r skills/solana-proof-pack ~/.agents/skills/
@@ -111,9 +111,6 @@ For a Solana AI Kit full install, the likely integration path is:
 cp -r skills/solana-proof-pack <project>/.claude/skills/
 cp -r skills/solana-agent-kit-plugin-builder <project>/.claude/skills/
 ```
-
-For local legacy Codex setups that still read `~/.codex/skills`, copy the same
-folders there as a fallback.
 
 Then reference them from the Solana AI Kit skill hub or registry as local skill
 candidates. See `integration/solana-ai-kit-checklist.md`.

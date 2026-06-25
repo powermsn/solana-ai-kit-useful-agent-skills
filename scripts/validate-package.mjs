@@ -7,7 +7,6 @@ const requiredFiles = [
   "README.md",
   "SUBMISSION.md",
   "LICENSE",
-  "PUBLISHING.md",
   "commands/proof-pack.md",
   "commands/demo-audit.md",
   "skills/solana-proof-pack/SKILL.md",

@@ -6,7 +6,7 @@ Solana AI Kit Useful Agent Skills: Proof Pack + Plugin Builder
 
 ## Short description
 
-I built a PR-ready two-skill package for Solana AI Kit.
+PR-ready two-skill package for Solana AI Kit.
 
 1. `solana-proof-pack`: helps builders create judge-ready evidence packs for
    grants, bounties, hackathons, and ecosystem submissions.
@@ -16,7 +16,7 @@ I built a PR-ready two-skill package for Solana AI Kit.
 
 ## Submission text
 
-I am submitting a complete agent skill package, not just a prompt.
+This is a complete agent skill package, not just a prompt.
 
 The first skill, `solana-proof-pack`, helps Solana builders turn their work into
 a credible submission package:
@@ -65,7 +65,7 @@ useful for both shipping and proving real work.
 1. Open the repository.
 2. Run `npm run validate`.
 3. Open `skills/solana-proof-pack/SKILL.md`.
-4. Ask Codex or Claude:
+4. Use this prompt in an agentic coding tool:
 
    ```text
    Use solana-proof-pack to create a judge-ready evidence pack for this bounty
@@ -75,7 +75,7 @@ useful for both shipping and proving real work.
 
 5. Show `examples/proof-pack-sample/sample-output.md`.
 6. Open `skills/solana-agent-kit-plugin-builder/SKILL.md`.
-7. Ask Codex or Claude:
+7. Use this prompt in an agentic coding tool:
 
    ```text
    Use the solana-agent-kit-plugin-builder skill to build a read-only plugin
@@ -100,11 +100,9 @@ useful for both shipping and proving real work.
 
 ## Links to include on Superteam
 
-- GitHub repository: publish this local package first, then paste the public repo URL.
-- Commit URL: paste the first commit URL after publishing.
-- Main skill path: `skills/solana-proof-pack/SKILL.md`
-- Technical skill path: `skills/solana-agent-kit-plugin-builder/SKILL.md`
-- Integration checklist path: `integration/solana-ai-kit-checklist.md`
+- GitHub repository: https://github.com/powermsn/solana-ai-kit-useful-agent-skills
+- Commit URL: https://github.com/powermsn/solana-ai-kit-useful-agent-skills/commit/3061e06
+- Main skill path: https://github.com/powermsn/solana-ai-kit-useful-agent-skills/blob/main/skills/solana-proof-pack/SKILL.md
+- Technical skill path: https://github.com/powermsn/solana-ai-kit-useful-agent-skills/blob/main/skills/solana-agent-kit-plugin-builder/SKILL.md
+- Integration checklist path: https://github.com/powermsn/solana-ai-kit-useful-agent-skills/blob/main/integration/solana-ai-kit-checklist.md
 - Optional demo video: add a Loom/YouTube link if recorded.
-
-The local publishing steps are in `PUBLISHING.md`.

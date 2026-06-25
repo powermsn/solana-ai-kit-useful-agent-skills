@@ -37,7 +37,7 @@ Suggested entries for `skill-registry.json`:
   {
     "name": "solana-proof-pack",
     "title": "Solana Proof Pack",
-    "source": "Publish this package first, then use the public GitHub repository URL",
+    "source": "https://github.com/powermsn/solana-ai-kit-useful-agent-skills",
     "category": "builder-workflow",
     "tags": ["proof", "grants", "bounties", "hackathons", "evidence", "demo"],
     "install": "copy skills/solana-proof-pack into .claude/skills/",
@@ -47,7 +47,7 @@ Suggested entries for `skill-registry.json`:
   {
     "name": "solana-agent-kit-plugin-builder",
     "title": "Solana Agent Kit Plugin Builder",
-    "source": "Publish this package first, then use the public GitHub repository URL",
+    "source": "https://github.com/powermsn/solana-ai-kit-useful-agent-skills",
     "category": "tooling",
     "tags": ["solana-agent-kit", "plugins", "actions", "zod", "vercel-ai", "langchain"],
     "install": "copy skills/solana-agent-kit-plugin-builder into .claude/skills/",
