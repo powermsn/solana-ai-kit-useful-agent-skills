@@ -1,0 +1,15 @@
+{
+  "name": "solana-ai-kit-useful-agent-skills",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Agent skill package for building Solana Agent Kit v2 plugins.",
+  "scripts": {
+    "validate": "npm run validate:shape && npm run validate:skills",
+    "validate:shape": "node scripts/validate-package.mjs",
+    "validate:skills": "npx skills-ref validate skills/solana-proof-pack && npx skills-ref validate skills/solana-agent-kit-plugin-builder",
+    "test:example": "cd examples/solana-actions-readiness-plugin && npm test",
+    "typecheck:example": "cd examples/solana-actions-readiness-plugin && npm run typecheck",
+    "verify": "npm run validate && npm run test:example && npm run typecheck:example"
+  }
+}
